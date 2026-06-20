@@ -1,0 +1,5 @@
+cleanup_expired_registrations:
+  cron: "0 0 * * *"
+  class: "CleanupExpiredRegistrationsJob"
+  queue: default
+  description: "Delete expired temporary seller registrations daily at midnight"

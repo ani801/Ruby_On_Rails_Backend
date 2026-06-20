@@ -1,0 +1,27 @@
+/.bundle
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+/tmp/pids/*
+!/tmp/pids/.keep
+
+# Ignore all default Active Storage uploaded files in development/test (not config).
+/storage/*
+!/storage/.keep
+/tmp/storage/*
+!/tmp/storage/.keep
+
+/public/assets
+
+# Ignore master key for decrypting credentials and other encrypted files.
+/config/master.key
+
+# Ignore env files containing secrets.
+.env
+.env.*
+
+# Editor / OS
+.DS_Store
+*.swp
+/.idea

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <style>
+      body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+      .container { max-width: 560px; margin: 0 auto; background: #fff; border-radius: 8px; padding: 40px; }
+      h2 { color: #333; }
+      p { color: #555; line-height: 1.6; }
+      .product-box { background: #f9f9f9; border: 1px solid #e0e0e0; border-radius: 6px;
+                     padding: 16px; margin: 20px 0; }
+      .product-name { font-size: 18px; font-weight: bold; color: #222; }
+      .product-price { color: #4f46e5; font-size: 16px; margin-top: 6px; }
+      .btn { display: inline-block; padding: 12px 28px; background: #4f46e5; color: #fff;
+             text-decoration: none; border-radius: 6px; font-weight: bold; margin: 20px 0; }
+      .footer { margin-top: 30px; font-size: 12px; color: #999; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Good news, <%= @buyer.name %>!</h2>
+      <p>A product you were waiting for is back in stock:</p>
+      <div class="product-box">
+        <div class="product-name"><%= @product.name %></div>
+        <div class="product-price">$<%= sprintf("%.2f", @product.price) %></div>
+      </div>
+      <p>Head over to the store before it sells out again.</p>
+      <a href="http://localhost:4200/products/<%= @product.id %>" class="btn">View Product</a>
+      <div class="footer">You received this because you subscribed to restock alerts for this product.</div>
+    </div>
+  </body>
+</html>
